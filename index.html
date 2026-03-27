@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GHGRP Facilities Map</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+  <!-- Marker Cluster CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>GHGRP Facilities Map</h2>
+
+<div id="controls">
+  <input type="text" id="searchBox" placeholder="Search industry type">
+  <button id="searchBtn">Search</button>
+
+  <select id="industrySelect">
+    <option value="">Select Industry Type</option>
+  </select>
+  <button id="filterBtn">Filter</button>
+
+  <button id="resetBtn">Reset</button>
+</div>
+
+<div id="map"></div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<!-- Marker Cluster -->
+<script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
